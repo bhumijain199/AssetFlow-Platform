@@ -117,4 +117,4 @@ http://localhost:5173
 ---
 
 ## Author
-Built by [Your Name] — [your@email.com]
+Built by Bhumi Jain — [bhumijain746@email.com]
