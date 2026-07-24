@@ -96,27 +96,6 @@ http://localhost:5173
 
 ---
 
-## Environment Variables
-
-```env
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/contentflow
-JWT_SECRET=your_secret_key
-
-# Cloudinary (free at cloudinary.com)
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
-
-# Email
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_USER=your@gmail.com
-EMAIL_PASS=your_app_password
-FREELANCER_EMAIL=your@gmail.com
-
-CLIENT_URL=http://localhost:5173
-```
 
 ---
 
