@@ -1,0 +1,12 @@
+# Node Modules
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Local File Uploads
+uploads/
+
+# Logs
+*.log
